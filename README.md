@@ -2,6 +2,10 @@
 
 # Laravel Rust Gtag
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gtag?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gtag/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gtag/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gtag/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-gtag?style=flat-square)](LICENSE.md)
+
 [Google tag (gtag.js)](https://developers.google.com/tag-platform/gtagjs) for [Laravel for Rust](https://laravel.com/rust), with its settings stored in the database: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-gtag](https://github.com/jeffersongoncalves/laravel-gtag). The settings live in the same `settings` rows (group `gtag`), through [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them.
